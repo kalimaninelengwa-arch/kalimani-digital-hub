@@ -1,9 +1,10 @@
 <!DOCTYPE html>
-<html lang="sw">
+<html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Kalimani Digital Hub</title>
+
   <style>
     *{
       margin:0;
@@ -49,7 +50,6 @@
       color:white;
       text-decoration:none;
       font-weight:bold;
-      transition:0.3s;
     }
 
     nav ul li a:hover{
@@ -75,12 +75,12 @@
     }
 
     .hero h2{
-      font-size:50px;
+      font-size:45px;
       margin-bottom:20px;
     }
 
     .hero p{
-      font-size:20px;
+      font-size:18px;
       margin-bottom:25px;
     }
 
@@ -92,12 +92,10 @@
       border-radius:8px;
       text-decoration:none;
       font-weight:bold;
-      transition:0.3s;
     }
 
     .btn:hover{
       background:#0ea5e9;
-      transform:scale(1.05);
     }
 
     section{
@@ -110,9 +108,8 @@
     }
 
     .title h2{
-      font-size:40px;
+      font-size:38px;
       color:#0f172a;
-      margin-bottom:10px;
     }
 
     .services{
@@ -126,11 +123,6 @@
       padding:30px;
       border-radius:15px;
       box-shadow:0 5px 15px rgba(0,0,0,0.1);
-      transition:0.4s;
-    }
-
-    .card:hover{
-      transform:translateY(-10px);
     }
 
     .card h3{
@@ -150,19 +142,6 @@
       border-radius:15px;
     }
 
-    .portfolio{
-      display:grid;
-      grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
-      gap:20px;
-    }
-
-    .portfolio img{
-      width:100%;
-      border-radius:12px;
-      height:250px;
-      object-fit:cover;
-    }
-
     .stats{
       background:#0f172a;
       color:white;
@@ -176,32 +155,8 @@
     }
 
     .stat h2{
-      font-size:45px;
+      font-size:40px;
       color:#38bdf8;
-    }
-
-    .team{
-      display:grid;
-      grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
-      gap:25px;
-    }
-
-    .team-member{
-      background:white;
-      border-radius:15px;
-      overflow:hidden;
-      box-shadow:0 5px 15px rgba(0,0,0,0.1);
-      text-align:center;
-    }
-
-    .team-member img{
-      width:100%;
-      height:300px;
-      object-fit:cover;
-    }
-
-    .team-member h3{
-      margin-top:15px;
     }
 
     .contact{
@@ -222,7 +177,6 @@
       padding:15px;
       border:none;
       border-radius:8px;
-      font-size:16px;
     }
 
     .contact button{
@@ -231,13 +185,7 @@
       background:#0f172a;
       color:white;
       border-radius:8px;
-      font-size:18px;
       cursor:pointer;
-      transition:0.3s;
-    }
-
-    .contact button:hover{
-      background:black;
     }
 
     footer{
@@ -245,21 +193,20 @@
       color:white;
       text-align:center;
       padding:25px;
-      margin-top:40px;
     }
 
     @media(max-width:768px){
       .hero h2{
-        font-size:35px;
+        font-size:30px;
       }
 
       nav{
         flex-direction:column;
-        gap:15px;
       }
     }
   </style>
 </head>
+
 <body>
 
 <header>
@@ -270,8 +217,6 @@
       <li><a href="#home">Home</a></li>
       <li><a href="#services">Services</a></li>
       <li><a href="#about">About</a></li>
-      <li><a href="#portfolio">Portfolio</a></li>
-      <li><a href="#team">Team</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul>
   </nav>
@@ -280,13 +225,9 @@
 <section class="hero" id="home">
   <div class="hero-content">
     <h2>Welcome to Kalimani Digital Hub</h2>
-
     <p>
-      Experts in Website Development, Software Development,
-      Branding, Digital Marketing, Ads Management,
-      Social Media Management and Business Growth.
+      We specialize in Website Development, Software Development, Branding, Digital Marketing, Ads Management, Social Media Management, and Business Growth.
     </p>
-
     <a href="#services" class="btn">Explore Services</a>
   </div>
 </section>
@@ -294,57 +235,38 @@
 <section id="services">
   <div class="title">
     <h2>Our Services</h2>
-    <p>Professional Digital Solutions For Your Business</p>
   </div>
 
   <div class="services">
 
     <div class="card">
       <h3>Website Development</h3>
-      <p>
-        Tunatengeneza websites za biashara, kampuni,
-        shule, hospitali, ecommerce na personal brands.
-      </p>
+      <p>We build professional websites for businesses, companies, schools, hospitals, and personal brands.</p>
     </div>
 
     <div class="card">
       <h3>Software Development</h3>
-      <p>
-        Tunaunda systems, dashboards, management software,
-        mobile apps na web applications.
-      </p>
+      <p>We develop systems, dashboards, web applications, and mobile apps.</p>
     </div>
 
     <div class="card">
       <h3>Digital Marketing</h3>
-      <p>
-        Facebook Ads, Instagram Ads, TikTok Ads,
-        Google Ads na online marketing strategies.
-      </p>
+      <p>We run Facebook Ads, Instagram Ads, TikTok Ads, and Google Ads campaigns.</p>
     </div>
 
     <div class="card">
       <h3>Branding</h3>
-      <p>
-        Logo design, business identity,
-        graphics design na brand positioning.
-      </p>
+      <p>We create logos, business identity, and brand designs.</p>
     </div>
 
     <div class="card">
       <h3>Social Media Management</h3>
-      <p>
-        Kusimamia kurasa za biashara,
-        kuongeza followers na engagement.
-      </p>
+      <p>We manage social media pages and increase engagement and followers.</p>
     </div>
 
     <div class="card">
-      <h3>Sales & Business Growth</h3>
-      <p>
-        Tunasaidia biashara kuongeza mauzo,
-        kupata wateja wapya na kukua online.
-      </p>
+      <h3>Business Growth</h3>
+      <p>We help businesses increase sales and get more customers online.</p>
     </div>
 
   </div>
@@ -353,34 +275,17 @@
 <section id="about">
   <div class="title">
     <h2>About Us</h2>
-    <p>Who We Are</p>
   </div>
 
   <div class="about">
-    <div>
-      <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?q=80&w=1200&auto=format&fit=crop">
-    </div>
+    <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72">
 
     <div>
       <h2>Kalimani Digital Hub</h2>
-
       <p>
-        Kalimani Digital Hub ni kampuni ya kisasa inayotoa huduma za
-        digital duniani kote. Tuna utaalamu mkubwa kwenye website development,
-        software engineering, branding, advertising, online business growth
-        na social media management.
+        Kalimani Digital Hub is a modern digital agency offering professional digital solutions worldwide.
+        We help businesses grow online using modern technology and strategies.
       </p>
-
-      <br>
-
-      <p>
-        Tunatumia teknolojia za kisasa kuhakikisha biashara yako inakuwa
-        professional, trusted na profitable online.
-      </p>
-
-      <br>
-
-      <a href="#contact" class="btn">Work With Us</a>
     </div>
   </div>
 </section>
@@ -388,11 +293,9 @@
 <section class="stats">
   <div class="title">
     <h2 style="color:white;">Our Achievements</h2>
-    <p>Trusted By Businesses</p>
   </div>
 
   <div class="stats-container">
-
     <div class="stat">
       <h2>150+</h2>
       <p>Websites Built</p>
@@ -400,117 +303,40 @@
 
     <div class="stat">
       <h2>90+</h2>
-      <p>Business Clients</p>
+      <p>Clients</p>
     </div>
 
     <div class="stat">
       <h2>250+</h2>
-      <p>Ads Campaigns</p>
+      <p>Ad Campaigns</p>
     </div>
 
     <div class="stat">
       <h2>24/7</h2>
-      <p>Support Services</p>
+      <p>Support</p>
     </div>
-
-  </div>
-</section>
-
-<section id="portfolio">
-  <div class="title">
-    <h2>Our Portfolio</h2>
-    <p>Some Of Our Digital Projects</p>
-  </div>
-
-  <div class="portfolio">
-    <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=1200&auto=format&fit=crop">
-
-    <img src="https://images.unsplash.com/photo-1559028012-481c04fa702d?q=80&w=1200&auto=format&fit=crop">
-
-    <img src="https://images.unsplash.com/photo-1522542550221-31fd19575a2d?q=80&w=1200&auto=format&fit=crop">
-
-    <img src="https://images.unsplash.com/photo-1516321497487-e288fb19713f?q=80&w=1200&auto=format&fit=crop">
-  </div>
-</section>
-
-<section id="team">
-  <div class="title">
-    <h2>Our Team</h2>
-    <p>Professional Digital Experts</p>
-  </div>
-
-  <div class="team">
-
-    <div class="team-member">
-      <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?q=80&w=1200&auto=format&fit=crop">
-      <h3>CEO & Founder</h3>
-      <p>Digital Business Strategist</p>
-      <br>
-    </div>
-
-    <div class="team-member">
-      <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?q=80&w=1200&auto=format&fit=crop">
-      <h3>Web Developer</h3>
-      <p>Frontend & Backend Developer</p>
-      <br>
-    </div>
-
-    <div class="team-member">
-      <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?q=80&w=1200&auto=format&fit=crop">
-      <h3>Marketing Expert</h3>
-      <p>Ads & Social Media Manager</p>
-      <br>
-    </div>
-
   </div>
 </section>
 
 <section id="contact">
   <div class="contact">
-
     <div class="title">
-      <br>
       <h2 style="color:white;">Contact Us</h2>
-      <p>Start Your Digital Journey Today</p>
     </div>
 
     <form>
-      <input type="text" placeholder="Your Name" required>
-
-      <input type="email" placeholder="Your Email" required>
-
-      <input type="text" placeholder="Phone Number" required>
-
-      <textarea rows="6" placeholder="Write Your Message"></textarea>
-
+      <input type="text" placeholder="Your Name">
+      <input type="email" placeholder="Your Email">
+      <textarea rows="5" placeholder="Your Message"></textarea>
       <button type="submit">Send Message</button>
     </form>
-
-    <br><br>
-
   </div>
 </section>
 
 <footer>
   <h3>Kalimani Digital Hub</h3>
-  <p>
-    Website Development | Software Development |
-    Branding | Digital Marketing | Social Media Management
-  </p>
-
-  <br>
-
-  <p>
-    © 2026 Kalimani Digital Hub. All Rights Reserved.
-  </p>
+  <p>Website Development | Software Development | Branding | Digital Marketing</p>
 </footer>
-
-<script>
-  document.querySelector('form').addEventListener('submit', function(e){
-    e.preventDefault();
-    alert('Message Sent Successfully!');
-  });
-</script>
 
 </body>
 </html>
