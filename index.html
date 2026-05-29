@@ -1,0 +1,516 @@
+<!DOCTYPE html>
+<html lang="sw">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kalimani Digital Hub</title>
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:Arial, sans-serif;
+    }
+
+    body{
+      background:#f4f7fb;
+      color:#222;
+      line-height:1.6;
+    }
+
+    header{
+      background:linear-gradient(135deg,#0f172a,#2563eb);
+      color:white;
+      padding:20px 8%;
+      position:sticky;
+      top:0;
+      z-index:1000;
+    }
+
+    nav{
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      flex-wrap:wrap;
+    }
+
+    nav h1{
+      font-size:30px;
+    }
+
+    nav ul{
+      display:flex;
+      list-style:none;
+      gap:20px;
+      flex-wrap:wrap;
+    }
+
+    nav ul li a{
+      color:white;
+      text-decoration:none;
+      font-weight:bold;
+      transition:0.3s;
+    }
+
+    nav ul li a:hover{
+      color:#38bdf8;
+    }
+
+    .hero{
+      min-height:90vh;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      text-align:center;
+      background:url('https://images.unsplash.com/photo-1516321318423-f06f85e504b3?q=80&w=1600&auto=format&fit=crop') center/cover;
+      color:white;
+      padding:20px;
+    }
+
+    .hero-content{
+      background:rgba(0,0,0,0.7);
+      padding:40px;
+      border-radius:15px;
+      max-width:800px;
+    }
+
+    .hero h2{
+      font-size:50px;
+      margin-bottom:20px;
+    }
+
+    .hero p{
+      font-size:20px;
+      margin-bottom:25px;
+    }
+
+    .btn{
+      display:inline-block;
+      padding:14px 30px;
+      background:#38bdf8;
+      color:white;
+      border-radius:8px;
+      text-decoration:none;
+      font-weight:bold;
+      transition:0.3s;
+    }
+
+    .btn:hover{
+      background:#0ea5e9;
+      transform:scale(1.05);
+    }
+
+    section{
+      padding:70px 8%;
+    }
+
+    .title{
+      text-align:center;
+      margin-bottom:50px;
+    }
+
+    .title h2{
+      font-size:40px;
+      color:#0f172a;
+      margin-bottom:10px;
+    }
+
+    .services{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+      gap:25px;
+    }
+
+    .card{
+      background:white;
+      padding:30px;
+      border-radius:15px;
+      box-shadow:0 5px 15px rgba(0,0,0,0.1);
+      transition:0.4s;
+    }
+
+    .card:hover{
+      transform:translateY(-10px);
+    }
+
+    .card h3{
+      margin-bottom:15px;
+      color:#2563eb;
+    }
+
+    .about{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+      gap:40px;
+      align-items:center;
+    }
+
+    .about img{
+      width:100%;
+      border-radius:15px;
+    }
+
+    .portfolio{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+      gap:20px;
+    }
+
+    .portfolio img{
+      width:100%;
+      border-radius:12px;
+      height:250px;
+      object-fit:cover;
+    }
+
+    .stats{
+      background:#0f172a;
+      color:white;
+    }
+
+    .stats-container{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+      gap:20px;
+      text-align:center;
+    }
+
+    .stat h2{
+      font-size:45px;
+      color:#38bdf8;
+    }
+
+    .team{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+      gap:25px;
+    }
+
+    .team-member{
+      background:white;
+      border-radius:15px;
+      overflow:hidden;
+      box-shadow:0 5px 15px rgba(0,0,0,0.1);
+      text-align:center;
+    }
+
+    .team-member img{
+      width:100%;
+      height:300px;
+      object-fit:cover;
+    }
+
+    .team-member h3{
+      margin-top:15px;
+    }
+
+    .contact{
+      background:#2563eb;
+      color:white;
+      border-radius:20px;
+    }
+
+    .contact form{
+      display:grid;
+      gap:15px;
+      max-width:700px;
+      margin:auto;
+    }
+
+    .contact input,
+    .contact textarea{
+      padding:15px;
+      border:none;
+      border-radius:8px;
+      font-size:16px;
+    }
+
+    .contact button{
+      padding:15px;
+      border:none;
+      background:#0f172a;
+      color:white;
+      border-radius:8px;
+      font-size:18px;
+      cursor:pointer;
+      transition:0.3s;
+    }
+
+    .contact button:hover{
+      background:black;
+    }
+
+    footer{
+      background:#020617;
+      color:white;
+      text-align:center;
+      padding:25px;
+      margin-top:40px;
+    }
+
+    @media(max-width:768px){
+      .hero h2{
+        font-size:35px;
+      }
+
+      nav{
+        flex-direction:column;
+        gap:15px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <nav>
+    <h1>Kalimani Digital Hub</h1>
+
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#portfolio">Portfolio</a></li>
+      <li><a href="#team">Team</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<section class="hero" id="home">
+  <div class="hero-content">
+    <h2>Welcome to Kalimani Digital Hub</h2>
+
+    <p>
+      Experts in Website Development, Software Development,
+      Branding, Digital Marketing, Ads Management,
+      Social Media Management and Business Growth.
+    </p>
+
+    <a href="#services" class="btn">Explore Services</a>
+  </div>
+</section>
+
+<section id="services">
+  <div class="title">
+    <h2>Our Services</h2>
+    <p>Professional Digital Solutions For Your Business</p>
+  </div>
+
+  <div class="services">
+
+    <div class="card">
+      <h3>Website Development</h3>
+      <p>
+        Tunatengeneza websites za biashara, kampuni,
+        shule, hospitali, ecommerce na personal brands.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>Software Development</h3>
+      <p>
+        Tunaunda systems, dashboards, management software,
+        mobile apps na web applications.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>Digital Marketing</h3>
+      <p>
+        Facebook Ads, Instagram Ads, TikTok Ads,
+        Google Ads na online marketing strategies.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>Branding</h3>
+      <p>
+        Logo design, business identity,
+        graphics design na brand positioning.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>Social Media Management</h3>
+      <p>
+        Kusimamia kurasa za biashara,
+        kuongeza followers na engagement.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>Sales & Business Growth</h3>
+      <p>
+        Tunasaidia biashara kuongeza mauzo,
+        kupata wateja wapya na kukua online.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+<section id="about">
+  <div class="title">
+    <h2>About Us</h2>
+    <p>Who We Are</p>
+  </div>
+
+  <div class="about">
+    <div>
+      <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?q=80&w=1200&auto=format&fit=crop">
+    </div>
+
+    <div>
+      <h2>Kalimani Digital Hub</h2>
+
+      <p>
+        Kalimani Digital Hub ni kampuni ya kisasa inayotoa huduma za
+        digital duniani kote. Tuna utaalamu mkubwa kwenye website development,
+        software engineering, branding, advertising, online business growth
+        na social media management.
+      </p>
+
+      <br>
+
+      <p>
+        Tunatumia teknolojia za kisasa kuhakikisha biashara yako inakuwa
+        professional, trusted na profitable online.
+      </p>
+
+      <br>
+
+      <a href="#contact" class="btn">Work With Us</a>
+    </div>
+  </div>
+</section>
+
+<section class="stats">
+  <div class="title">
+    <h2 style="color:white;">Our Achievements</h2>
+    <p>Trusted By Businesses</p>
+  </div>
+
+  <div class="stats-container">
+
+    <div class="stat">
+      <h2>150+</h2>
+      <p>Websites Built</p>
+    </div>
+
+    <div class="stat">
+      <h2>90+</h2>
+      <p>Business Clients</p>
+    </div>
+
+    <div class="stat">
+      <h2>250+</h2>
+      <p>Ads Campaigns</p>
+    </div>
+
+    <div class="stat">
+      <h2>24/7</h2>
+      <p>Support Services</p>
+    </div>
+
+  </div>
+</section>
+
+<section id="portfolio">
+  <div class="title">
+    <h2>Our Portfolio</h2>
+    <p>Some Of Our Digital Projects</p>
+  </div>
+
+  <div class="portfolio">
+    <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=1200&auto=format&fit=crop">
+
+    <img src="https://images.unsplash.com/photo-1559028012-481c04fa702d?q=80&w=1200&auto=format&fit=crop">
+
+    <img src="https://images.unsplash.com/photo-1522542550221-31fd19575a2d?q=80&w=1200&auto=format&fit=crop">
+
+    <img src="https://images.unsplash.com/photo-1516321497487-e288fb19713f?q=80&w=1200&auto=format&fit=crop">
+  </div>
+</section>
+
+<section id="team">
+  <div class="title">
+    <h2>Our Team</h2>
+    <p>Professional Digital Experts</p>
+  </div>
+
+  <div class="team">
+
+    <div class="team-member">
+      <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?q=80&w=1200&auto=format&fit=crop">
+      <h3>CEO & Founder</h3>
+      <p>Digital Business Strategist</p>
+      <br>
+    </div>
+
+    <div class="team-member">
+      <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?q=80&w=1200&auto=format&fit=crop">
+      <h3>Web Developer</h3>
+      <p>Frontend & Backend Developer</p>
+      <br>
+    </div>
+
+    <div class="team-member">
+      <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?q=80&w=1200&auto=format&fit=crop">
+      <h3>Marketing Expert</h3>
+      <p>Ads & Social Media Manager</p>
+      <br>
+    </div>
+
+  </div>
+</section>
+
+<section id="contact">
+  <div class="contact">
+
+    <div class="title">
+      <br>
+      <h2 style="color:white;">Contact Us</h2>
+      <p>Start Your Digital Journey Today</p>
+    </div>
+
+    <form>
+      <input type="text" placeholder="Your Name" required>
+
+      <input type="email" placeholder="Your Email" required>
+
+      <input type="text" placeholder="Phone Number" required>
+
+      <textarea rows="6" placeholder="Write Your Message"></textarea>
+
+      <button type="submit">Send Message</button>
+    </form>
+
+    <br><br>
+
+  </div>
+</section>
+
+<footer>
+  <h3>Kalimani Digital Hub</h3>
+  <p>
+    Website Development | Software Development |
+    Branding | Digital Marketing | Social Media Management
+  </p>
+
+  <br>
+
+  <p>
+    © 2026 Kalimani Digital Hub. All Rights Reserved.
+  </p>
+</footer>
+
+<script>
+  document.querySelector('form').addEventListener('submit', function(e){
+    e.preventDefault();
+    alert('Message Sent Successfully!');
+  });
+</script>
+
+</body>
+</html>
